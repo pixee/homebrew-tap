@@ -1,24 +1,24 @@
 class Pixee < Formula
   desc "CLI for the Pixee agentic AppSec platform"
   homepage "https://github.com/pixee/pixee-cli"
-  version "0.23.1"
+  version "0.24.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pixee/pixee-cli/releases/download/v0.23.1/pixee-darwin-arm64.tar.gz"
-      sha256 "a552cad76786a98a19ed0426aad96e6a03f86689b3da8b9cc1fca4d6de67d814"
+      url "https://github.com/pixee/pixee-cli/releases/download/v0.24.0/pixee-darwin-arm64.tar.gz"
+      sha256 "0664dd34a252198fa128821506e23e1e46995255a9008895d635358d6a757574"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/pixee/pixee-cli/releases/download/v0.23.1/pixee-linux-x64.tar.gz"
-      sha256 "c6c4b063c25b1a8c3b685dac55c7a26f32f78d42e5b6217e50ba0d3c9e9ad043"
+      url "https://github.com/pixee/pixee-cli/releases/download/v0.24.0/pixee-linux-x64.tar.gz"
+      sha256 "ae826c4464206e804cbbb6aaa0af02da222eed7d127c56663e42c9a0729c518d"
     end
     on_arm do
-      url "https://github.com/pixee/pixee-cli/releases/download/v0.23.1/pixee-linux-arm64.tar.gz"
-      sha256 "644b74c194814e31053304ed81868ef69af380132f7da636aefc0ba394fc6e9c"
+      url "https://github.com/pixee/pixee-cli/releases/download/v0.24.0/pixee-linux-arm64.tar.gz"
+      sha256 "88c78bbba031a19b56a110a97ff71c68df2acc9ae295a91af5819e2fcae51209"
     end
   end
 
